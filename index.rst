@@ -8,7 +8,7 @@ Searchable transcripts of the Post Office Horizon IT Inquiry hearings
 
 .. note::
 
-   Latest update: 25th May 2026, adding over 4,000 new pieces of evidence from the official site.
+   Latest update: 26th November 2026, adding over 1,000 new pieces of evidence from the official site.
 
 The Post Office Horizon IT Inquiry was established in 2020, led by retired high
 court judge Sir Wyn Williams, to investigate the “failings which occurred with
